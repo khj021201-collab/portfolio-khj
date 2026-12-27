@@ -25,8 +25,8 @@ function render() {
   renderPagination(document.querySelector('#experience-pagination'), currentPage, page.totalPages, (pageNumber) => { currentPage = pageNumber; render(); });
 }
 function renderPagination(container,page,pageCount,onChange){if(!container)return;container.innerHTML=pageCount<2?'':`<nav class="pagination" aria-label="경험 페이지"><button type="button" data-page="${page-1}" ${page===1?'disabled':''} aria-label="이전 페이지">이전</button><span>${page} / ${pageCount}</span><button type="button" data-page="${page+1}" ${page===pageCount?'disabled':''} aria-label="다음 페이지">다음</button></nav>`;container.querySelectorAll('button[data-page]').forEach((button)=>button.addEventListener('click',()=>onChange(Number(button.dataset.page))));}
-filterButtons.forEach((button) => button.addEventListener('click', () => {activeCategory=button.dataset.category;currentPage=1;filterButtons.forEach((item)=>item.classList.toggle('is-active',item===button));render();}));
-search.addEventListener('input',()=>{currentPage=1;render();});
+filterButtons.forEach((button) => button.addEventListener('click', () => {activeCategory=button.dataset.category;currentPage=1;filterButtons.forEach((item)=>item.classList.toggle('is-active',item===button));window.portfolioAnalytics?.track('experience_filter',{category:button.dataset.category});render();}));
+search.addEventListener('input',()=>{currentPage=1;render();const queryLength=search.value.trim().length;if(queryLength===0||queryLength>=3)window.portfolioAnalytics?.track('experience_search',{search_term_length:queryLength});});
 document.querySelectorAll('nav a[href^="#"]').forEach((link)=>link.addEventListener('click',(event)=>{const target=document.querySelector(link.getAttribute('href'));if(!target)return;event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.pushState(null,'',link.getAttribute('href'));}));
 const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();
 list.innerHTML=Array.from({length:PAGE_SIZE},()=>'<article class="experience-card skeleton-card" aria-hidden="true"><span></span><h3></h3><p></p><p></p><div></div></article>').join('');
