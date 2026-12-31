@@ -81,7 +81,7 @@ test('portfolio email buttons open a contact dialog containing the current addre
  const html=fs.readFileSync(path.join(__dirname,'..','public','index.html'),'utf8');
  assert.equal((html.match(/class="button[^\"]*email-popup-open/g)||[]).length,2);
  assert.match(html,/id="email-dialog"[^>]*aria-labelledby="email-dialog-title"/);
- assert.match(html,/href="mailto:khj200212@naver\.com">khj200212@naver\.com/);
+ assert.match(html,/href="mailto:khj021201@gmail\.com">khj021201@gmail\.com/);
  assert.match(html,/class="email-copy-button"/);
  assert.equal((html.match(/class="email-popup-open" href="mailto:/g)||[]).length,0);
  assert.doesNotMatch(html,/khj021201@naver\.com/);

@@ -30,6 +30,20 @@
     "sortOrder": 2
   },
   {
+    "id": "major-lab-analysis",
+    "category": "연구·논문",
+    "title": "전공 미생물·이화학 실험",
+    "summary": "식품분석실험·식품미생물학실험·식품위생학실험에서 식품공전 시험법을 직접 수행했습니다. 시료 25 g을 희석액 225 mL와 균질화한 뒤 10배 단계 희석해 일반세균수·대장균군을 건조필름으로 계수했고, 유당배지법 추정시험, 선택배지를 이용한 살모넬라·황색포도상구균 검출, MYP 배지의 Bacillus cereus 정량을 했습니다. 이화학 시험으로 수분·pH를 측정하고 BSA 검량선으로 단백질(Lowry·Bradford)을 정량했습니다.",
+    "tags": [
+      "식품공전 시험법",
+      "일반세균수·대장균군",
+      "선택배지",
+      "단백질 정량"
+    ],
+    "result": "전공 실험 (2024)",
+    "sortOrder": 3
+  },
+  {
     "id": "bodeulchan-rnd",
     "category": "설계·기획",
     "title": "고령친화 닭가슴살 간장조림 「보들찬」 R&D 기획",
@@ -42,7 +56,7 @@
       "제품 기획"
     ],
     "result": "식품신제품설계학 개인 과제 (2026)",
-    "sortOrder": 3
+    "sortOrder": 4
   },
   {
     "id": "law-monitoring-ai",
@@ -56,7 +70,7 @@
       "원문 대조"
     ],
     "result": "2026.12~ 운영 중",
-    "sortOrder": 4
+    "sortOrder": 5
   },
   {
     "id": "ai-control-dashboard",
@@ -69,7 +83,7 @@
       "이슈 관리"
     ],
     "result": "48시간 이수 (2026.10~2026.11)",
-    "sortOrder": 5
+    "sortOrder": 6
   },
   {
     "id": "portfolio-site",
@@ -82,7 +96,7 @@
       "배포·운영"
     ],
     "result": "직접 제작·운영",
-    "sortOrder": 6
+    "sortOrder": 7
   },
   {
     "id": "food-safety-paper",
@@ -96,7 +110,7 @@
       "1인 참가"
     ],
     "result": "본선 진출 (2026.07)",
-    "sortOrder": 7
+    "sortOrder": 8
   },
   {
     "id": "meat-freshness-display",
@@ -110,7 +124,7 @@
       "팀 프로젝트"
     ],
     "result": "우수상 (2025.05~2025.10)",
-    "sortOrder": 8
+    "sortOrder": 9
   },
   {
     "id": "mandu-design",
@@ -124,7 +138,7 @@
       "팀장"
     ],
     "result": "창의적공학설계 (2024)",
-    "sortOrder": 9
+    "sortOrder": 10
   },
   {
     "id": "pinecorn-straw",
@@ -137,7 +151,7 @@
       "부산물 활용"
     ],
     "result": "창의적공학설계 (2024)",
-    "sortOrder": 10
+    "sortOrder": 11
   },
   {
     "id": "department-promotion",
@@ -149,7 +163,7 @@
       "전공 홍보"
     ],
     "result": "커리어넷 학과 홍보 공모전 입상 (2025.06)",
-    "sortOrder": 11
+    "sortOrder": 12
   },
   {
     "id": "c-anchor-planning",
@@ -162,7 +176,7 @@
       "기획"
     ],
     "result": "2026 활동",
-    "sortOrder": 12
+    "sortOrder": 13
   },
   {
     "id": "student-council-planning",
@@ -175,7 +189,7 @@
       "안전 계획"
     ],
     "result": "2025 활동",
-    "sortOrder": 13
+    "sortOrder": 14
   },
   {
     "id": "tennis-treasurer",
@@ -188,7 +202,7 @@
       "운영 개선"
     ],
     "result": "총무 (2025)",
-    "sortOrder": 14
+    "sortOrder": 15
   },
   {
     "id": "admissions-assistant",
@@ -201,7 +215,7 @@
       "사전 확인"
     ],
     "result": "2년 6개월 근무",
-    "sortOrder": 15
+    "sortOrder": 16
   },
   {
     "id": "teaching-assistant",
@@ -214,7 +228,7 @@
       "소통"
     ],
     "result": "TA (2026.09~2026.12)",
-    "sortOrder": 16
+    "sortOrder": 17
   },
   {
     "id": "hitejinro-supporters",
@@ -226,7 +240,7 @@
       "소비자 소통"
     ],
     "result": "대외활동",
-    "sortOrder": 17
+    "sortOrder": 18
   },
   {
     "id": "military-driver",
@@ -239,6 +253,6 @@
       "사전 점검"
     ],
     "result": "군 복무",
-    "sortOrder": 18
+    "sortOrder": 19
   }
 ]
